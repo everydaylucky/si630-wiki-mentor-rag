@@ -1,0 +1,45 @@
+{
+  "sample_size": 200,
+  "Random": {
+    "rouge_l": 0.1196,
+    "rouge_l_std": 0.0484,
+    "semantic_sim": 0.4368,
+    "semantic_sim_std": 0.1217
+  },
+  "BM25": {
+    "rouge_l": 0.1309,
+    "rouge_l_std": 0.0571,
+    "semantic_sim": 0.4751,
+    "semantic_sim_std": 0.1278
+  },
+  "Semantic": {
+    "rouge_l": 0.1283,
+    "rouge_l_std": 0.0561,
+    "semantic_sim": 0.5095,
+    "semantic_sim_std": 0.1307
+  },
+  "Hybrid": {
+    "rouge_l": 0.1373,
+    "rouge_l_std": 0.0584,
+    "semantic_sim": 0.5107,
+    "semantic_sim_std": 0.124
+  },
+  "Zero-shot GPT": {
+    "rouge_l": 0.0894,
+    "rouge_l_std": 0.0464,
+    "semantic_sim": 0.5247,
+    "semantic_sim_std": 0.1381
+  },
+  "RAG GPT": {
+    "rouge_l": 0.114,
+    "rouge_l_std": 0.0489,
+    "semantic_sim": 0.5728,
+    "semantic_sim_std": 0.1386
+  },
+  "Rerank GPT": {
+    "rouge_l": 0.1606,
+    "rouge_l_std": 0.0572,
+    "semantic_sim": 0.5956,
+    "semantic_sim_std": 0.1373
+  }
+}

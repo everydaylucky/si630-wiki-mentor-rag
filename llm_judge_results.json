@@ -1,0 +1,70 @@
+{
+  "n": 200,
+  "judge_model": "gpt-4o",
+  "scores": {
+    "Random": {
+      "coherence": 1.945,
+      "naturalness": 2.63,
+      "groundedness": 1.615,
+      "relevance": 1.525,
+      "helpfulness": 1.45,
+      "overall": 1.64
+    },
+    "BM25": {
+      "coherence": 2.53,
+      "naturalness": 3.035,
+      "groundedness": 2.16,
+      "relevance": 2.33,
+      "helpfulness": 2.04,
+      "overall": 2.275
+    },
+    "Semantic": {
+      "coherence": 2.855,
+      "naturalness": 3.16,
+      "groundedness": 2.49,
+      "relevance": 2.725,
+      "helpfulness": 2.36,
+      "overall": 2.6
+    },
+    "Hybrid": {
+      "coherence": 2.845,
+      "naturalness": 3.225,
+      "groundedness": 2.46,
+      "relevance": 2.715,
+      "helpfulness": 2.345,
+      "overall": 2.62
+    },
+    "Zero-shot": {
+      "coherence": 4.635,
+      "naturalness": 4.65,
+      "groundedness": 4.25,
+      "relevance": 4.62,
+      "helpfulness": 4.49,
+      "overall": 4.495
+    },
+    "RAG": {
+      "coherence": 4.825,
+      "naturalness": 4.85,
+      "groundedness": 4.515,
+      "relevance": 4.795,
+      "helpfulness": 4.695,
+      "overall": 4.72
+    },
+    "Rerank": {
+      "coherence": 4.86,
+      "naturalness": 4.905,
+      "groundedness": 4.275,
+      "relevance": 4.67,
+      "helpfulness": 4.41,
+      "overall": 4.535
+    },
+    "Finetuned": {
+      "coherence": 4.025,
+      "naturalness": 4.275,
+      "groundedness": 3.46,
+      "relevance": 4.035,
+      "helpfulness": 3.335,
+      "overall": 3.705
+    }
+  }
+}

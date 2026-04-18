@@ -1,0 +1,9 @@
+openai>=1.30
+httpx
+numpy
+scipy
+tqdm
+rouge_score
+rank_bm25
+tiktoken
+python-dotenv

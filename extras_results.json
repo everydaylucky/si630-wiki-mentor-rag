@@ -1,0 +1,58 @@
+{
+  "hybrid_alpha_sweep": {
+    "0.0": 0.12750057637461631,
+    "0.25": 0.12889690008263358,
+    "0.5": 0.13332406667654315,
+    "0.75": 0.13238644438489236,
+    "1.0": 0.1293680458126124
+  },
+  "oracle_topk": {
+    "1": 0.12982591459270923,
+    "3": 0.17335805597294812,
+    "5": 0.19042321838098725,
+    "10": 0.21186154984389355,
+    "20": 0.2317348516548196
+  },
+  "length_correlation": {
+    "random": {
+      "mean_len": 62.5,
+      "spearman": 0.228,
+      "pearson": 0.233
+    },
+    "bm25": {
+      "mean_len": 63.4,
+      "spearman": 0.137,
+      "pearson": 0.057
+    },
+    "semantic": {
+      "mean_len": 58.6,
+      "spearman": 0.158,
+      "pearson": 0.089
+    },
+    "hybrid": {
+      "mean_len": 65.8,
+      "spearman": 0.179,
+      "pearson": 0.014
+    },
+    "zero-shot": {
+      "mean_len": 288.5,
+      "spearman": -0.29,
+      "pearson": -0.256
+    },
+    "rag": {
+      "mean_len": 202.8,
+      "spearman": -0.139,
+      "pearson": -0.135
+    },
+    "rerank": {
+      "mean_len": 79.4,
+      "spearman": 0.027,
+      "pearson": 0.054
+    },
+    "finetuned": {
+      "mean_len": 42.3,
+      "spearman": 0.343,
+      "pearson": 0.159
+    }
+  }
+}

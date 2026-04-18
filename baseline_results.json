@@ -1,0 +1,32 @@
+{
+  "n_train": 16418,
+  "n_val": 2052,
+  "n_test": 2053,
+  "train_period": "2021-05-05 ~ 2025-10-03",
+  "test_period": "2025-12-12 ~ 2026-02-19",
+  "hybrid_alpha": 0.5,
+  "random": {
+    "rouge_l": 0.1148,
+    "rouge_l_std": 0.0494,
+    "semantic_sim": 0.4325,
+    "semantic_sim_std": 0.121
+  },
+  "bm25": {
+    "rouge_l": 0.1275,
+    "rouge_l_std": 0.0602,
+    "semantic_sim": 0.4801,
+    "semantic_sim_std": 0.1328
+  },
+  "semantic": {
+    "rouge_l": 0.1294,
+    "rouge_l_std": 0.0581,
+    "semantic_sim": 0.5111,
+    "semantic_sim_std": 0.1345
+  },
+  "hybrid": {
+    "rouge_l": 0.1333,
+    "rouge_l_std": 0.0641,
+    "semantic_sim": 0.5077,
+    "semantic_sim_std": 0.1326
+  }
+}

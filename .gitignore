@@ -1,0 +1,8 @@
+.env
+cache/
+data/
+*.jsonl
+finetune_job.json
+__pycache__/
+*.pyc
+.DS_Store
